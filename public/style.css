@@ -1,0 +1,32 @@
+a{
+    color: rgb(81, 119, 135) !important;
+}
+.heading{
+    text-align: center;
+}
+.margin-bottom-15{
+    margin-bottom: 15px;
+}
+.question-list {
+    border: 1px solid #bc9b9b;
+    padding: 15px;
+    margin: 10px;
+}
+.question-list h4{
+    margin: 0;
+    padding: 0;
+}
+.question-list a,.question-title {
+    font-size: 18px;
+    text-decoration: none;
+    color: #0c2e3c !important;
+}
+.answer-wrapper{
+    border-bottom: 1px solid #7b7e91;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+.my-question{
+    display: flex;
+    justify-content: space-between;
+}
